@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy New Year 2027 - XII-F6</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <canvas id="fireworks"></canvas>
+
+    <main class="container">
+
+        <div class="badge">✦ NEW BEGINNING ✦</div>
+
+        <h1>HAPPY NEW YEAR</h1>
+
+        <div class="special">
+            Special for Grades XII-F6
+        </div>
+
+        <div class="year">2027</div>
+
+        <p class="subtitle">
+            A new year, a new chapter, a new beginning.
+        </p>
+
+
+
+        <section class="greeting">
+
+            <div class="section-title">
+                ✦ A MESSAGE FOR US ✦
+            </div>
+
+            <div class="message-box">
+
+                <h2>Selamat Tahun Baru!</h2>
+
+                <p>
+                    Tahun baru bukan sekadar pergantian angka,
+                    tetapi juga kesempatan untuk memulai cerita
+                    yang lebih baik dari sebelumnya.
+                </p>
+
+            </div>
+
+
+            <div class="message-box foreign-box">
+
+                <span class="language">ENGLISH</span>
+
+                <h3>A New Beginning</h3>
+
+                <p>
+                    As we step into 2027, I hope we can leave
+                    every difficult moment behind and welcome
+                    new opportunities with courage and happiness.
+                </p>
+
+                <div class="translation">
+                    Saat kita melangkah menuju tahun 2027,
+                    semoga kita bisa meninggalkan setiap masa
+                    sulit di belakang dan menyambut kesempatan
+                    baru dengan keberanian serta kebahagiaan.
+                </div>
+
+                <div class="click-hint">
+                    ✧ Tap to see translation
+                </div>
+
+            </div>
+
+
+            <div class="message-box foreign-box">
+
+                <span class="language">DEUTSCH</span>
+
+                <h3>Ein Jahr voller Hoffnung</h3>
+
+                <p>
+                    Möge dieses Jahr voller Glück, Gesundheit
+                    und Erfolg sein. Ich hoffe, dass jeder von uns
+                    seine Träume verwirklichen kann und niemals
+                    aufhört, an sich selbst zu glauben.
+                </p>
+
+                <div class="translation">
+                    Semoga tahun ini dipenuhi kebahagiaan,
+                    kesehatan, dan kesuksesan. Aku berharap
+                    setiap dari kita dapat mewujudkan impiannya
+                    dan tidak pernah berhenti percaya pada diri sendiri.
+                </div>
+
+                <div class="click-hint">
+                    ✧ Tap to see translation
+                </div>
+
+            </div>
+
+
+            <div class="message-box">
+
+                <span class="language">INDONESIA</span>
+
+                <h3>Kenangan dan Perjalanan</h3>
+
+                <p>
+                    Terima kasih untuk semua cerita, tawa,
+                    pengalaman, dan kenangan yang telah kita
+                    lalui bersama. Semoga perjalanan kita ke
+                    depannya dipenuhi hal-hal baik.
+                </p>
+
+            </div>
+
+
+            <div class="message-box prayer-box">
+
+                <span class="language">A LITTLE PRAYER</span>
+
+                <h3>Harapan untuk Kita Semua</h3>
+
+                <p>
+                    Semoga kita semua sukses selalu, diberikan
+                    kesehatan, kemudahan dalam setiap langkah,
+                    berhasil meraih cita-cita, dan mendapatkan
+                    masa depan yang jauh lebih baik.
+                </p>
+
+            </div>
+
+
+            <div class="message-box foreign-box">
+
+                <span class="language">DEUTSCH</span>
+
+                <h3>Auf ein neues Jahr!</h3>
+
+                <p>
+                    Auf ein neues Jahr voller Hoffnung,
+                    Erfolg und unvergesslicher Erinnerungen!
+                </p>
+
+                <div class="translation">
+                    Untuk tahun baru yang penuh harapan,
+                    kesuksesan, dan kenangan yang tidak terlupakan!
+                </div>
+
+                <div class="click-hint">
+                    ✧ Tap to see translation
+                </div>
+
+            </div>
+
+
+            <div class="signature">
+                With Love & Hope ♡
+            </div>
+
+        </section>
+
+
+
+        <section class="form-section">
+
+            <h2>✦ Create Your Own Greeting ✦</h2>
+
+            <p class="form-description">
+                Pilih ucapan yang ingin dimasukkan ke kartu.
+            </p>
+
+
+            <div class="selection-actions">
+
+                <button type="button" onclick="selectAllMessages()">
+                    Pilih Semua
+                </button>
+
+                <button type="button" onclick="clearAllMessages()">
+                    Tanpa Pilihan
+                </button>
+
+            </div>
+
+
+            <div class="message-options">
+
+                <label>
+                    <input type="checkbox" class="message-choice" value="0" checked>
+                    <span>Selamat Tahun Baru!</span>
+                </label>
+
+                <label>
+                    <input type="checkbox" class="message-choice" value="1" checked>
+                    <span>A New Beginning (English)</span>
+                </label>
+
+                <label>
+                    <input type="checkbox" class="message-choice" value="2" checked>
+                    <span>Ein Jahr voller Hoffnung (German)</span>
+                </label>
+
+                <label>
+                    <input type="checkbox" class="message-choice" value="3" checked>
+                    <span>Kenangan dan Perjalanan</span>
+                </label>
+
+                <label>
+                    <input type="checkbox" class="message-choice" value="4" checked>
+                    <span>Harapan untuk Kita Semua</span>
+                </label>
+
+                <label>
+                    <input type="checkbox" class="message-choice" value="5" checked>
+                    <span>Auf ein neues Jahr! (German)</span>
+                </label>
+
+            </div>
+
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Masukkan nama penerima"
+            >
+
+            <textarea
+                id="message"
+                placeholder="Tulis ucapan tambahanmu (opsional)..."
+            ></textarea>
+
+
+            <button class="create-button" onclick="generateCard()">
+                 Buat Kartu Ucapan
+            </button>
+
+            <button class="download" onclick="downloadImage()">
+                 Download Gambar PNG
+            </button>
+
+        </section>
+
+
+        <canvas id="resultCanvas" width="1080" height="2200"></canvas>
+
+
+        <footer>
+            Made💫✨Fally-tly [Drio' afs]
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
